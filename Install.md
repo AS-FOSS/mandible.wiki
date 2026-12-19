@@ -1,5 +1,3 @@
-# Install
-
 mandible runs on Linux and macOS, on x86_64 and arm64. Windows is not supported: the limits on what mandible runs
 rely on POSIX process groups, and Windows tools have help conventions mandible does not read.
 

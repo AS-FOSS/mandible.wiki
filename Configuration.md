@@ -1,5 +1,3 @@
-# Configuration
-
 Press `?`, then `Tab`, to change settings inside mandible. A change shows at once and is saved.
 
 The file is `~/.config/mandible/config.toml`, or `~/Library/Application Support/mandible/config.toml` on macOS. You can

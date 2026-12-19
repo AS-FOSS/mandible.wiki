@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## A Tool Looks Wrong
 
 Press `t` first to see the tool's own text. If mandible shows less than that text, or something different, report it:

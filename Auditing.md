@@ -1,5 +1,3 @@
-# Auditing
-
 An audit is you looking at a tool in mandible and saying whether it is right. The project's own figures come from one
 Ubuntu machine on ARM. The tools on yours are probably ones mandible has never been checked against.
 

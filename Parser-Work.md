@@ -1,5 +1,3 @@
-# Parser Work
-
 Parser work turns a help page that mandible reads wrongly into one it reads correctly. It has two steps, and the first
 one needs no Rust. You can stop after it.
 

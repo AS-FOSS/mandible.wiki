@@ -1,5 +1,3 @@
-# How It Works
-
 mandible asks the tool itself. It reads three sources and merges them:
 
 1. The tool's `--help` text.

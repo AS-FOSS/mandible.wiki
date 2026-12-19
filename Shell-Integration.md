@@ -1,5 +1,3 @@
-# Shell Integration
-
 ## Completions
 
 The Homebrew, apt, dnf and Nix packages install completions. After `cargo install` or a direct download, mandible

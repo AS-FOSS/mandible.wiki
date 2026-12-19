@@ -1,5 +1,3 @@
-# Using mandible
-
 ```console
 mandible git
 ```

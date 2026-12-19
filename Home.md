@@ -1,5 +1,3 @@
-# mandible Guide
-
 mandible shows any command-line tool's `--help` as a tree you can browse and search. These pages cover what the
 README leaves out. They are copied to the project's wiki at each release.
 

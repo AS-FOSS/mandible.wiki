@@ -1,5 +1,3 @@
-# Development Setup
-
 ## Build and Run
 
 You need Git, [Rust](https://rustup.rs) 1.88 or newer, and a C compiler for linking.

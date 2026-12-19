@@ -1,5 +1,3 @@
-# Contributing
-
 You do not need to know Rust, or how the parser works, to help. Pick the row that fits the time you have:
 
 | You want to | Time | You need |
