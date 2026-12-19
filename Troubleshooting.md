@@ -52,4 +52,4 @@ mandible refuses to start as root. Some tools contact a system service even when
 change something. `--allow-root` starts it anyway.
 
 ---
-_This page is copied from [docs/guide/troubleshooting.md](https://github.com/AS-FOSS/mandible/blob/main/docs/guide/troubleshooting.md) at each release._
+_This page is copied from [docs/guide/troubleshooting.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/troubleshooting.md) at each release._

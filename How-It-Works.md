@@ -24,13 +24,13 @@ mandible has to run a tool to ask for its help. These limits apply to every run:
 - mandible refuses to run as root.
 
 A tool that ignores its arguments and writes to a fixed place on the disk is outside these limits. The full policy is
-section 6 of the [design document](https://github.com/AS-FOSS/mandible/blob/main/docs/design.md).
+section 6 of the [design document](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/design.md).
 
 ## How Accurate It Is
 
 A person compares a random sample of tools with each tool's own help. The README shows the result for each release, and
-[How accuracy is measured](https://github.com/AS-FOSS/mandible/blob/main/docs/accuracy.md) explains the method. Counts of flags found are never used as accuracy,
+[How accuracy is measured](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/accuracy.md) explains the method. Counts of flags found are never used as accuracy,
 because invented flags would raise them.
 
 ---
-_This page is copied from [docs/guide/how-it-works.md](https://github.com/AS-FOSS/mandible/blob/main/docs/guide/how-it-works.md) at each release._
+_This page is copied from [docs/guide/how-it-works.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/how-it-works.md) at each release._

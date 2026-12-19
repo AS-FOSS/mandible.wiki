@@ -72,8 +72,13 @@ nix flake update mandible
 
 Then rebuild as usual. `nix flake update` with no name updates every input.
 
-Two other addresses work. A tag such as `github:AS-FOSS/mandible/v0.9.1` stays on that release.
-`github:AS-FOSS/mandible`, with nothing after it, follows `main`, including work that is not released yet.
+To stay on one version, use its tag instead of `latest`:
+
+```nix
+inputs.mandible.url = "github:AS-FOSS/mandible/v0.9.1";
+```
+
+`github:AS-FOSS/mandible`, with nothing after it, follows `main`, including unreleased work.
 
 ## Cargo
 
@@ -82,7 +87,7 @@ cargo binstall mandible   # downloads the released binary
 cargo install mandible    # builds it, with Rust 1.88 or newer
 ```
 
-Cargo installs no shell completions. [Shell Integration](Shell-Integration) has the one command that adds them.
+Cargo installs no man page and no shell completions. [Shell Integration](Shell-Integration) has the one command that adds them.
 
 ## Direct Download
 
@@ -90,4 +95,4 @@ Every [release](https://github.com/AS-FOSS/mandible/releases/latest) has standal
 packages, each with a `.sha256` file to check it against.
 
 ---
-_This page is copied from [docs/guide/install.md](https://github.com/AS-FOSS/mandible/blob/main/docs/guide/install.md) at each release._
+_This page is copied from [docs/guide/install.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/install.md) at each release._

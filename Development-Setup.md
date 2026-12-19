@@ -48,8 +48,8 @@ see [Parser Work](Parser-Work).
 Say what changes and why, and how you checked it. A screenshot helps for anything visible. One change per pull request
 is easiest to review.
 
-[CONTRIBUTING.md](https://github.com/AS-FOSS/mandible/blob/main/CONTRIBUTING.md) has the remaining rules for code, and the [design document](https://github.com/AS-FOSS/mandible/blob/main/docs/design.md)
+[CONTRIBUTING.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/CONTRIBUTING.md) has the remaining rules for code, and the [design document](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/design.md)
 explains the reasons behind them. You do not have to read the design document first.
 
 ---
-_This page is copied from [docs/guide/development.md](https://github.com/AS-FOSS/mandible/blob/main/docs/guide/development.md) at each release._
+_This page is copied from [docs/guide/development.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/development.md) at each release._

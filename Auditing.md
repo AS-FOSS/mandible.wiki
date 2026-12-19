@@ -44,4 +44,4 @@ Your pull request adds two files under `audit/submissions/<your login>/`. After 
 become tests or issues that name your audit. You are credited in the release notes.
 
 ---
-_This page is copied from [docs/guide/auditing.md](https://github.com/AS-FOSS/mandible/blob/main/docs/guide/auditing.md) at each release._
+_This page is copied from [docs/guide/auditing.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/auditing.md) at each release._
