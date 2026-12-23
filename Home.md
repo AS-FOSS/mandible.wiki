@@ -18,4 +18,4 @@ README leaves out. They are copied to the project's wiki at each release.
 - [Parser Work](Parser-Work): how a wrong tool becomes a test, and then a fix.
 
 ---
-_This page is copied from [docs/guide/README.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/README.md) at each release._
+_This page is copied from [docs/guide/README.md](https://github.com/AS-FOSS/mandible/blob/v0.9.3/docs/guide/README.md) at each release._

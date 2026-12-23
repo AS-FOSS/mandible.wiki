@@ -45,4 +45,4 @@ Some tools find their subcommands as separate programs: `cargo clippy` runs `car
 `git-lfs`. mandible lists the ones on your `PATH`. The mark says the tool's own help does not mention them.
 
 ---
-_This page is copied from [docs/guide/using.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/using.md) at each release._
+_This page is copied from [docs/guide/using.md](https://github.com/AS-FOSS/mandible/blob/v0.9.3/docs/guide/using.md) at each release._

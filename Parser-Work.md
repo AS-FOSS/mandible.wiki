@@ -47,12 +47,12 @@ A test is a saved copy of the help text and a small file saying what is wrong. I
 4. Run `cargo xtask corpus`. Your test should be listed as a known failure.
 5. Open a pull request with only that folder.
 
-[corpus/README.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/corpus/README.md) lists everything a test can state.
+[corpus/README.md](https://github.com/AS-FOSS/mandible/blob/v0.9.3/corpus/README.md) lists everything a test can state.
 
 ## Fix It
 
 1. Find out what the layout is. Open the tool with `cargo run -p mandible -- mytool` and compare with `t`.
-2. Look for other tools that print the same layout. [The shape atlas](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/shapes.md) lists the known ones, with an id for
+2. Look for other tools that print the same layout. [The shape atlas](https://github.com/AS-FOSS/mandible/blob/v0.9.3/docs/shapes.md) lists the known ones, with an id for
    each and the tools that use it.
 3. Find the code. Rows, headings and usage lines are read in `mandible-extract/src/help_text/sections/`. Code comments
    name the atlas id they handle, so searching for the id finds the rule.
@@ -76,4 +76,4 @@ Some help text is ambiguous even to a person. Showing the tool's own text is bet
 invent flags for other tools is turned down.
 
 ---
-_This page is copied from [docs/guide/parser-work.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/parser-work.md) at each release._
+_This page is copied from [docs/guide/parser-work.md](https://github.com/AS-FOSS/mandible/blob/v0.9.3/docs/guide/parser-work.md) at each release._

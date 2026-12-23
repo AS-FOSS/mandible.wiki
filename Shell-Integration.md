@@ -39,4 +39,4 @@ selected command and exits. The interface draws on stderr, so stdout carries onl
 `mandible --shell-init bash` to read the lines, and change them to use another key.
 
 ---
-_This page is copied from [docs/guide/shell.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/shell.md) at each release._
+_This page is copied from [docs/guide/shell.md](https://github.com/AS-FOSS/mandible/blob/v0.9.3/docs/guide/shell.md) at each release._

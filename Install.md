@@ -95,4 +95,4 @@ Every [release](https://github.com/AS-FOSS/mandible/releases/latest) has standal
 packages, each with a `.sha256` file to check it against.
 
 ---
-_This page is copied from [docs/guide/install.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/install.md) at each release._
+_This page is copied from [docs/guide/install.md](https://github.com/AS-FOSS/mandible/blob/v0.9.3/docs/guide/install.md) at each release._

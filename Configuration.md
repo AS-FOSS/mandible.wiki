@@ -65,4 +65,4 @@ These win over the file:
 | `MANDIBLE_LOG` | Debug log, written to stderr, for example `MANDIBLE_LOG=debug` |
 
 ---
-_This page is copied from [docs/guide/configuration.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/configuration.md) at each release._
+_This page is copied from [docs/guide/configuration.md](https://github.com/AS-FOSS/mandible/blob/v0.9.3/docs/guide/configuration.md) at each release._

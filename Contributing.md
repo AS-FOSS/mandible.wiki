@@ -47,4 +47,4 @@ Open [an issue](https://github.com/AS-FOSS/mandible/issues/new/choose). For a la
 it.
 
 ---
-_This page is copied from [docs/guide/contributing.md](https://github.com/AS-FOSS/mandible/blob/v0.9.2/docs/guide/contributing.md) at each release._
+_This page is copied from [docs/guide/contributing.md](https://github.com/AS-FOSS/mandible/blob/v0.9.3/docs/guide/contributing.md) at each release._
